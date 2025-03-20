@@ -1,3 +1,8 @@
+# Day 1
+Watched a video about [Design A Limit Order Book ](https://www.youtube.com/watch?v=nmYx6tQxtSs&t=943s)
+I think this is a good starting point by implementing his idea first. 
+Remark: Some comment in the video no one will implement like this in real world. Let's see...
+
 # Day 0
 I'm attempting to transition into the finance sector, \
 but it's ironic that without prior experience, \

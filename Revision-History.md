@@ -1,3 +1,10 @@
+# Day 2
+Got error when trying to using google benchmark in my MacPC.
+`Unable to determine clock rate from sysctl: hw.cpufrequency` 
+Since this project are focusing on doing comparison only for studying purpose. \
+I think this is OK for use simple method (i.e. Google Test) as I always use same PC. 
+
+
 # Day 1
 Watched a video about [Design A Limit Order Book ](https://www.youtube.com/watch?v=nmYx6tQxtSs&t=943s)
 I think this is a good starting point by implementing his idea first. 

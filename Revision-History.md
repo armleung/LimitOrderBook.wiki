@@ -1,3 +1,10 @@
+# Day 3 & 4
+Read this [blog](https://habr.com/en/articles/581170/) for benchmarking \
+Quite useful, one point of the distribution of different type of order. 
+For now, I will focus on Limit order only as different type order implement may invoke \
+different data storage or even different flow. Might not be very relevant to current objective \ 
+Let's foucs on Limit order and create some base benchmark first.
+
 # Day 2
 Got error when trying to using google benchmark in my MacPC.
 `Unable to determine clock rate from sysctl: hw.cpufrequency` 

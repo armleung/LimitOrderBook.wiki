@@ -1,3 +1,11 @@
+# Day 5 
+Reach 1.3M transaction per second. \
+Doing the comparison between the heap one and the AVL tree one [This Project](https://github.com/brprojects/Limit-Order-Book)\
+From the result graph, you can see not only slower than the AVL tree one. \
+But also the timing distribution are not quite close to one stable value. \
+Result see follow\
+![Heap Vs AVL Tree Timing Distribution](https://raw.githubusercontent.com/armleung/LimitOrderBook/refs/heads/main/analysis/2_CompareWithTree/AVLTreeVsHeap.png) 
+
 # Day 3 & 4
 Read this [blog](https://habr.com/en/articles/581170/) for benchmarking \
 Quite useful, one point of the distribution of different type of order. 
